@@ -1,0 +1,10 @@
+Wymagane jest zainstalowanie dockera https://docs.docker.com/engine/install/
+Używamy poniższego polecenia
+`docker run --name specjalisci -e POSTGRES_PASSWORD=postgres -e POSTGRES_USER=postgres -e POSTGRES_DB=specjalisci -p 5432:5432 -d postgres`
+
+Do edycji danych polecam pgAdmin https://www.pgadmin.org/download/
+
+(wg chata gpt) W pliku konfiguracyjnym App.config lub Web.config dodaj wpis konfiguracyjny dla połączenia z bazą danych PostgreSQL:
+`<connectionStrings>`
+    `<add name="MyDbContext" connectionString="Server=localhost;Port=5432;Database=specjalisci;User Id=postgres;Password=postgres;" providerName="Npgsql" />`
+`</connectionStrings>`
