@@ -4,20 +4,14 @@ Używamy poniższego polecenia
 
 Do edycji danych polecam pgAdmin https://www.pgadmin.org/download/
 
-Adres bazy: localhost
-
-Port: 5432
-
-Nazwa bazy: specjalisci
-
-Login: postgres
-
-Hasło: postgres
+Adres bazy: localhost<br />
+Port: 5432<br />
+Nazwa bazy: specjalisci<br />
+Login: postgres<br />
+Hasło: postgres<br />
 
 (wg chata gpt) W pliku konfiguracyjnym App.config lub Web.config dodaj wpis konfiguracyjny dla połączenia z bazą danych PostgreSQL:
 
-`<connectionStrings>`
-
-`<add name="MyDbContext" connectionString="Server=localhost;Port=5432;Database=specjalisci;User Id=postgres;Password=postgres;" providerName="Npgsql"/>`
-
+`<connectionStrings>`<br />
+`<add name="MyDbContext" connectionString="Server=localhost;Port=5432;Database=specjalisci;User Id=postgres;Password=postgres;" providerName="Npgsql"/>`<br />
 `</connectionStrings>`
