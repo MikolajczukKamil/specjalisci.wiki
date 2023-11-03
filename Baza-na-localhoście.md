@@ -6,5 +6,6 @@ Do edycji danych polecam pgAdmin https://www.pgadmin.org/download/
 
 (wg chata gpt) W pliku konfiguracyjnym App.config lub Web.config dodaj wpis konfiguracyjny dla połączenia z bazą danych PostgreSQL:
 `<connectionStrings>`
+
 `<add name="MyDbContext" connectionString="Server=localhost;Port=5432;Database=specjalisci;User Id=postgres;Password=postgres;" providerName="Npgsql"/>`
 `</connectionStrings>`
