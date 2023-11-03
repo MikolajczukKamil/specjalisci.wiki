@@ -8,5 +8,4 @@ Do edycji danych polecam pgAdmin https://www.pgadmin.org/download/
 
 `<connectionStrings>`
 `<add name="MyDbContext" connectionString="Server=localhost;Port=5432;Database=specjalisci;User Id=postgres;Password=postgres;" providerName="Npgsql"/>`
-
 `</connectionStrings>`
