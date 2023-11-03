@@ -2,7 +2,7 @@ Wymagane jest zainstalowanie dockera https://docs.docker.com/engine/install/<br 
 Używamy poniższe polecenie<br />
 `docker run --name specjalisci -e POSTGRES_PASSWORD=postgres -e POSTGRES_USER=postgres -e POSTGRES_DB=specjalisci -p 5432:5432 -d postgres`
 
-Do edycji danych polecam pgAdmin https://www.pgadmin.org/download/
+Do edycji danych polecam pgAdmin, ale nie powinien być konieczny https://www.pgadmin.org/download/
 
 Adres bazy: localhost<br />
 Port: 5432<br />
