@@ -5,9 +5,13 @@ Używamy poniższego polecenia
 Do edycji danych polecam pgAdmin https://www.pgadmin.org/download/
 
 Adres bazy: localhost
+
 Port: 5432
+
 Nazwa bazy: specjalisci
+
 Login: postgres
+
 Hasło: postgres
 
 (wg chata gpt) W pliku konfiguracyjnym App.config lub Web.config dodaj wpis konfiguracyjny dla połączenia z bazą danych PostgreSQL:
