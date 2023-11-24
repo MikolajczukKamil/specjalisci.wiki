@@ -7,8 +7,8 @@
 2. docker-compose -f database/init.yaml up -d
 
 # Jak się podłączyć
-Nazwa serwera: database-specjalisci
-Adres: localhost
-Port: 5438
-Username: postgres
+Nazwa serwera: database-specjalisci </br>
+Adres: localhost</br>
+Port: 5438</br>
+Username: postgres</br>
 Hasło: !qqG9zfE^Ze!4k
