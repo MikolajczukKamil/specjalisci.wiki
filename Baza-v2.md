@@ -3,8 +3,9 @@
 2. Używamy polecenia docker-compose -f database/init.yaml up -d
 
 # Jak zaciągnąć zmiany
-1. docker rm -f database-specjalisci
-2. docker-compose -f database/init.yaml up -d
+1. Wchodzimy do katalogu specjalisci
+2. docker rm -f database-specjalisci
+3. docker-compose -f database/init.yaml up -d
 
 # Jak się podłączyć
 Nazwa serwera: database-specjalisci <br>
