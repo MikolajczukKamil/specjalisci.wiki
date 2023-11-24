@@ -8,7 +8,7 @@
 
 # Jak się podłączyć
 Nazwa serwera: database-specjalisci <br>
-Adres: localhost</br>
-Port: 5438</br>
-Username: postgres</br>
+Adres: localhost<br>
+Port: 5438<br>
+Username: postgres<br>
 Hasło: !qqG9zfE^Ze!4k
